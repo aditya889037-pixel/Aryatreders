@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Telegram Access</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+}
+
+.container{
+padding:40px 20px;
+}
+
+h1{
+font-size:32px;
+color:#00ffd5;
+margin-bottom:10px;
+}
+
+.subtitle{
+opacity:0.8;
+margin-bottom:30px;
+}
+
+.timer{
+font-size:28px;
+background:#111;
+padding:15px;
+border-radius:10px;
+display:inline-block;
+margin-bottom:30px;
+box-shadow:0 0 15px #00ffd5;
+}
+
+.button{
+display:inline-block;
+padding:15px 30px;
+background:#00ffd5;
+color:black;
+font-weight:bold;
+border-radius:50px;
+text-decoration:none;
+box-shadow:0 0 20px #00ffd5;
+transition:0.3s;
+}
+
+.button:hover{
+transform:scale(1.05);
+}
+
+.footer{
+margin-top:40px;
+font-size:14px;
+opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>👑 VIP Private Telegram Channel</h1>
+<p class="subtitle">Limited Access • High Accuracy • Professional Team Managed</p>
+
+<div class="timer" id="countdown">
+Access Closing In: 00:30
+</div>
+
+<br>
+
+<a class="button" href="https://t.me/+qb5ivd9mJ7Y1YWNl">
+🚀 Join VIP Instantly
+</a>
+
+<p class="footer">
+Only Serious Members Allowed • Entry May Close Anytime
+</p>
+
+</div>
+
+<script>
+var timeLeft = 30;
+var countdown = document.getElementById("countdown");
+
+var timer = setInterval(function(){
+timeLeft--;
+countdown.innerHTML = "Access Closing In: 00:" + (timeLeft<10?"0"+timeLeft:timeLeft);
+
+if(timeLeft <= 0){
+clearInterval(timer);
+window.location.href="https://t.me/+qb5ivd9mJ7Y1YWNl";
+}
+},1000);
+</script>
+
+</body>
+</html>
